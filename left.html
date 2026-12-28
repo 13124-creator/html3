@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="UTF-8"><title>เมนู</title>
+<link rel="stylesheet" href="assets/style.css"></head><body><aside class="sidebar">
+<div class="side-kicker">EXPLORE MUSIC WORLD</div>
+<div class="searchbox"><input id="menuSearch" type="search" placeholder="⌕  ค้นหาแนวเพลง..." aria-label="ค้นหาแนวเพลง"></div>
+<a class="menu-link active" href="right.html" target="right"><span class="menu-icon">⌂</span><span>หน้าแรก</span></a>
+
+<div class="side-section">แนวดนตรีพื้นฐาน</div>
+<a class="menu-link" href="page1.html" target="right"><span class="menu-icon">♫</span><span>01 เพลงป๊อป</span></a><a class="menu-link" href="page2.html" target="right"><span class="menu-icon">♬</span><span>02 เพลงแจ๊ส</span></a><a class="menu-link" href="page3.html" target="right"><span class="menu-icon">⚡</span><span>03 เพลงร็อก</span></a><a class="menu-link" href="page4.html" target="right"><span class="menu-icon">𝄞</span><span>04 เพลงคลาสสิก</span></a>
+<div class="side-section">แนวดนตรีเพิ่มเติม</div>
+<a class="menu-link" href="page5.html" target="right"><span class="menu-icon">♩</span><span>05 ฮิปฮอป</span></a><a class="menu-link" href="page6.html" target="right"><span class="menu-icon">♡</span><span>06 อาร์แอนด์บี</span></a><a class="menu-link" href="page7.html" target="right"><span class="menu-icon">✦</span><span>07 เพลงอินดี้</span></a><a class="menu-link" href="page8.html" target="right"><span class="menu-icon">◈</span><span>08 อิเล็กทรอนิกส์</span></a><a class="menu-link" href="page9.html" target="right"><span class="menu-icon">♬</span><span>09 เพลงคันทรี</span></a><a class="menu-link" href="page10.html" target="right"><span class="menu-icon">♭</span><span>10 เพลงโฟล์ก</span></a><a class="menu-link" href="page11.html" target="right"><span class="menu-icon">▣</span><span>11 เพลงประกอบภาพยนตร์</span></a>
+<div class="side-section">เรียนรู้เพิ่มเติม</div>
+<a class="menu-link" href="page12.html" target="right"><span class="menu-icon">♨</span><span>12 ดนตรีไทย</span></a><a class="menu-link" href="page13.html" target="right"><span class="menu-icon">♫</span><span>13 เครื่องดนตรี</span></a><a class="menu-link" href="page14.html" target="right"><span class="menu-icon">✧</span><span>14 ประโยชน์ของดนตรี</span></a><a class="menu-link" href="page15.html" target="right"><span class="menu-icon">⌛</span><span>15 ประวัติดนตรี</span></a>
+
+<div class="side-foot"><strong>Music is universal.</strong>เสียงดนตรีเชื่อมโยงผู้คนผ่านอารมณ์ ความทรงจำ และวัฒนธรรม</div>
+</aside><script>
+const search=document.getElementById('menuSearch');
+search.addEventListener('input',()=>{const q=search.value.toLowerCase();document.querySelectorAll('.menu-link').forEach(a=>{a.style.display=a.textContent.toLowerCase().includes(q)?'flex':'none';});});
+</script></body></html>
